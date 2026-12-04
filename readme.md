@@ -204,3 +204,16 @@ Use your own Supabase credentials. Never commit the `.env` file or expose the se
 
 ```bash
 python -m uvicorn src.main:app --reload --port 800
+## Application Screenshots
+
+### Home & Price Prediction
+![Home Page](screenshots/home-1.png)
+![Price Prediction Page](screenshots/home-2.png)
+
+### Prediction History
+![Prediction History](screenshots/prediction-history.png)
+
+### Model Performance
+![Model Performance 1](screenshots/model-performance-1.png)
+![Model Performance 2](screenshots/model-performance-2.png)
+![Model Performance 3](screenshots/model-performance-3.png)
