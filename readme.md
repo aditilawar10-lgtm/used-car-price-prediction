@@ -217,3 +217,8 @@ python -m uvicorn src.main:app --reload --port 800
 ![Model Performance 1](screenshots/model-performance-1.png)
 ![Model Performance 2](screenshots/model-performance-2.png)
 ![Model Performance 3](screenshots/model-performance-3.png)
+## Live Demo
+
+🚀 **Try AutoValue:** [Open Live Application](https://natural-youthfulness-production-c838e80c.up.railway.app)
+
+📘 **API Documentation:** [Explore FastAPI Swagger Docs](https://used-car-price-prediction-production-7297cb02.up.railway.app/docs)
